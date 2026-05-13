@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cuore — Digital Menu | Vegetarian Restaurant Rajkot</title>
+    <meta
+      name="description"
+      content="Cuore digital menu: vegetarian fine dining in Rajkot. Starters, mains, desserts, drinks. Scan QR at your table. English & Gujarati."
+    />
+    <meta name="keywords" content="Cuore, Rajkot, vegetarian restaurant, digital menu, Gujarati, QR menu" />
+    <meta name="theme-color" content="#0c0b0a" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://example.com/cuore-menu/" />
+    <meta property="og:title" content="Cuore — Digital Menu" />
+    <meta
+      property="og:description"
+      content="From the heart, for the soul. Browse Cuore's all-day vegetarian menu."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:locale:alternate" content="gu_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Noto+Sans+Gujarati:wght@400;600;700&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Cuore",
+        "description": "Vegetarian fine dining — memory, emotion, colour and craft.",
+        "servesCuisine": "Vegetarian; Indian; Global",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Rajkot",
+          "addressRegion": "Gujarat",
+          "addressCountry": "IN"
+        },
+        "telephone": "+91-281-000-0000",
+        "url": "https://example.com/cuore-menu/",
+        "priceRange": "₹₹₹"
+      }
+    </script>
+    <!-- Replace G-XXXX with your GA4 ID -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXX');
+    </script>
+    -->
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true"></div>
+    <a class="skip-link" href="#soups">Skip to menu</a>
+    <header class="site-header" role="banner"></header>
+
+    <section class="hero" aria-label="Introduction"></section>
+
+    <div class="toolbar" role="region" aria-label="Display options"></div>
+
+    <div class="cat-nav-wrap">
+      <nav class="cat-nav" aria-label="Menu sections"></nav>
+    </div>
+
+    <main id="main">
+      <div id="menu-sections"></div>
+    </main>
+
+    <section class="cta-strip" aria-labelledby="cta-heading">
+      <div class="cta-inner">
+        <h2 id="cta-heading" data-cta-title>Book a table</h2>
+        <p data-cta-text></p>
+        <div class="cta-buttons">
+          <a class="btn btn-primary" data-cta-reserve href="https://example.com/reserve" rel="noopener">Reserve</a>
+          <a class="btn btn-ghost" data-cta-call href="tel:+912810000000">Call Cuore</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p data-footer-note></p>
+      <p style="margin-top: 0.75rem">© Cuore · Rajkot</p>
+    </footer>
+
+    <div class="drawer-backdrop" data-drawer-backdrop></div>
+    <aside class="drawer" data-drawer aria-hidden="true" id="cart-drawer">
+      <div class="drawer-head">
+        <h2 data-drawer-title>Cart</h2>
+        <button type="button" class="btn btn-ghost" data-drawer-close>Close</button>
+      </div>
+      <div class="drawer-body" data-drawer-body></div>
+      <div class="drawer-foot">
+        <div class="total">
+          <span data-total-label>Total (INR)</span>
+          <span data-cart-total>₹0</span>
+        </div>
+        <button type="button" class="btn btn-primary btn-block" data-place-order disabled aria-disabled="true">Submit</button>
+      </div>
+    </aside>
+
+    <div class="modal-backdrop" data-modal-backdrop role="dialog" aria-modal="true" aria-labelledby="fb-title">
+      <div class="modal">
+        <h3 id="fb-title"></h3>
+        <p data-feedback-sub style="color: var(--muted); font-size: 0.9rem; margin-top: 0"></p>
+        <div class="stars" role="group" aria-label="Rating">
+          <button type="button" data-star aria-label="1 star">★</button>
+          <button type="button" data-star aria-label="2 stars">★</button>
+          <button type="button" data-star aria-label="3 stars">★</button>
+          <button type="button" data-star aria-label="4 stars">★</button>
+          <button type="button" data-star aria-label="5 stars">★</button>
+        </div>
+        <textarea data-feedback-text placeholder="Optional comment"></textarea>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" data-skip-feedback>Skip</button>
+          <button type="button" class="btn btn-primary" data-send-feedback>Send</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast-host" id="toast-host" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="data/menu.js"></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
